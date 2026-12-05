@@ -1,1 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viscosity AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="mark">V</div>
+      <div>
+        <h1>Viscosity AI</h1>
+        <p>Your personal AI assistant</p>
+      </div>
+      <span id="status" class="status">Checking…</span>
+    </header>
 
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="bubble assistant">
+        Hello! I'm Viscosity. How can I help you today?
+      </div>
+    </section>
+
+    <form id="chat-form">
+      <textarea id="message" rows="2"
+        placeholder="Message Viscosity…" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+
+    <p class="note">Your messages are sent to the Viscosity server.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
